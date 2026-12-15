@@ -93,4 +93,4 @@ INSERT INTO products (name, category, price, unit, image_res_id, description, st
 INSERT INTO promos (code, description, discount_percent, min_order_amount, active) VALUES
 ('LYN10', 'Giảm 10% cho đơn từ 100.000đ', 10, 100000, 1),
 ('LYN20', 'Giảm 20% cho đơn từ 300.000đ', 20, 300000, 1),
-('VIP30', 'Giảm 30% cho đơn từ 500.000đ', 30, 500000, 1),
+('VIP30', 'Giảm 30% cho đơn từ 500.000đ', 30, 500000, 1);
